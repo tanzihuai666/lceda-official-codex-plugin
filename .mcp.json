@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "lceda-official-cli": {
+      "command": "node",
+      "cwd": ".",
+      "args": ["./mcp/lceda-mcp-proxy.mjs"],
+      "startup_timeout_sec": 30,
+      "tool_timeout_sec": 180
+    }
+  }
+}

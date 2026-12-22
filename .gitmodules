@@ -1,0 +1,6 @@
+[submodule "skills/lceda-layout-skill"]
+	path = skills/lceda-layout-skill
+	url = https://github.com/staystrongluo-eng/lceda-layout-skill.git
+[submodule "skills/easyeda-client-cli/references/upstream"]
+	path = skills/easyeda-client-cli/references/upstream
+	url = https://github.com/easyeda/easyeda-client-cli.git

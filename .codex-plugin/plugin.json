@@ -1,0 +1,31 @@
+{
+  "name": "lceda-official",
+  "version": "2.2.11+codex.2",
+  "description": "嘉立创EDA专业版桌面端官方 CLI 与 MCP 的本地增强集成：AI 主导原理图排版、布线与审图，PCB 设计与审板、DRC 和制造导出。",
+  "author": {
+    "name": "tanzihuai666 and upstream contributors",
+    "url": "https://github.com/tanzihuai666"
+  },
+  "homepage": "https://github.com/tanzihuai666/lceda-official-codex-plugin",
+  "repository": "https://github.com/tanzihuai666/lceda-official-codex-plugin",
+  "keywords": ["嘉立创EDA", "lceda-pro", "easyeda", "eprj3", "pcb", "drc"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "嘉立创EDA官方",
+    "shortDescription": "嘉立创EDA专业版原理图排版、PCB 设计与审查",
+    "longDescription": "基于官方 CLI、MCP 和本地增强技能，由 AI 规划原理图与 PCB，逐脚比对网表，复核实际图面、工程约束和 DRC。支持只读审图、审板及制造文件导出。",
+    "developerName": "EasyEDA Official Skills & Local Integration",
+    "category": "Developer Tools",
+    "capabilities": ["MCP", "Schematic", "PCB", "DRC"],
+    "websiteURL": "https://github.com/tanzihuai666/lceda-official-codex-plugin",
+    "defaultPrompt": [
+      "只读审查原理图的功能分区、走线、标注、跨页连接与电气风险，给出逐页建议。",
+      "用嘉立创EDA官方插件从零设计 .eprj3 原理图与 PCB，先和我确认设计约束。",
+      "只读审查指定的 .eprj3 或 .epro2 工程，按 P0、P1、P2 列出整改建议。"
+    ],
+    "brandColor": "#1E6BFF",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+*.local.json
+drc-output/
+output/
